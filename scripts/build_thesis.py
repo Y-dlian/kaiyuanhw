@@ -719,7 +719,6 @@ table(
         ["FileChange", "path、status、old_path、insertions、deletions", "文件级归并与行增删"],
         ["FileInfo", "path、role、loc、classes、functions、cyclomatic", "静态结构"],
         ["FunctionInfo", "path、qualname、lineno、complexity、nested", "函数级复杂度"],
-        ["CoverageInfo", "path、percent、executed、missing", "覆盖率关联"],
     ],
     "表 4-2  核心数据对象",
     [2.4, 9.5, 3.7],
