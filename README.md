@@ -2,7 +2,7 @@
 
 **面向开源 Python 仓库的提交历史、静态复杂度与测试覆盖分析工具**
 
-[课程论文](docs/开源软件基础大作业_于继昊_20242081231.docx) · [论文 PDF](docs/开源软件基础大作业_于继昊_20242081231.pdf) · [自动分析报告](data/requests/report.md) · [复现步骤](docs/SUBMISSION_GUIDE.md)
+[课程论文](docs/开源软件基础大作业_于继昊_20242081231.docx) · [论文 PDF](docs/开源软件基础大作业_于继昊_20242081231.pdf) · [自动分析报告](data/requests/report.md) · [复现步骤](docs/SUBMISSION_GUIDE.md) · [GitHub 仓库](https://github.com/Y-dlian/kaiyuanhw)
 
 - 课程：2026 年开源软件基础
 - 作者：于继昊（20242081231），大连理工大学软件学院，水下智能机器人专业

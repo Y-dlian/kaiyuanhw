@@ -14,33 +14,37 @@
 
 论文中使用的学号为 **20242081231**，项目组为 **于继昊（单人，组长）**。当前定稿已按你删页后的内容更新：封面不编页码，正文页脚显示“第 X 页 / 共 33 页”，PDF 总页数为 34 页（含封面）。如只需改页脚或目录，请在 Word 中更新域/目录，不要重跑 `scripts/build_thesis.py`，否则会重新生成完整版并覆盖删页结果。
 
-## 2. 把源程序提交到 GitHub
+## 2. GitHub 仓库
 
-课程要求由组长创建 GitHub 仓库并提交源程序。当前工程已经包含按功能拆分的本地 Git 提交历史，但还没有绑定远程仓库。请按下面步骤操作（把 `<你的GitHub用户名>` 替换为实际用户名）：
+课程要求由组长创建 GitHub 仓库并提交源程序。当前仓库已经创建、绑定并推送：
+
+- 仓库地址：<https://github.com/Y-dlian/kaiyuanhw>
+- 分支：`main`
+- 本地 12 条按功能拆分的提交已推送；最近一次提交为 `docs: update TOC and footer after page deletions`。
+
+如果后续还要更新：
 
 ```powershell
 cd RepoSift
 git status
-
-# 在 GitHub 网页端新建一个名为 RepoSift 的空仓库（不要勾选 README、.gitignore、License）
-git remote add origin https://github.com/<你的GitHub用户名>/RepoSift.git
-git branch -M main
-git push -u origin main
+git add -A
+git commit -m "docs: update ..."
+git push
 ```
 
-如果本地还没有 `git` 提交历史，可先检查：
+查看提交历史：
 
 ```powershell
-git log --oneline -10
+git log --oneline -12
 ```
 
-当前预期应能看到从“脚手架”“Git 历史”“AST/覆盖率”“指标/图表”“测试”“数据”“论文”等分步提交。提交作者应为 **于继昊**。如果使用小组账号，请把组员加入仓库并让他们补充各自的提交；本项目当前按单人完成。
+提交作者为 **于继昊**。如果后续增加组员，请把组员加入仓库并让他们补充各自的提交；当前项目按单人完成。
 
 > 不要提交 `_corpus/`、`.venv/`、`docs/preview*` 等中间目录；`.gitignore` 已排除大部分环境文件。
 
 ## 3. 提交前检查清单
 
-- [ ] GitHub 仓库已创建，`origin` 指向正确仓库，`main` 分支已 push。
+- [x] GitHub 仓库已创建并 push：<https://github.com/Y-dlian/kaiyuanhw>。
 - [ ] `reposift version` 可以运行，`pytest` 52 项全部通过。
 - [ ] `docs/` 下的 DOCX 和 PDF 都能打开；目录页码与 Word 中一致。
 - [ ] 论文封面学号、姓名、学院、专业、指导教师、完成日期正确。
