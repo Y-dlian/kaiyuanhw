@@ -4,15 +4,15 @@
 
 | 文件 | 用途 |
 |---|---|
-| `docs/开源软件基础大作业_于继昊_20242081231.docx` | 论文电子版，38 页（含封面），目录和页码已更新 |
-| `docs/开源软件基础大作业_于继昊_20242081231.pdf` | 论文 PDF，便于检查和直接打印 |
+| `docs/开源软件基础大作业_于继昊_20242081231.docx` | 论文电子版，34 页（含封面），目录和页码已按删页后的正文更新 |
+| `docs/开源软件基础大作业_于继昊_20242081231.pdf` | 论文 PDF（34 页），便于检查和直接打印 |
 | `data/requests/report.md` | RepoSift 自动生成的分析报告 |
 | `data/requests/*.csv`、`summary.json` | 可复核的导出数据 |
 | `src/reposift/`、`tests/`、`scripts/` | 源程序和 52 个测试 |
 | `data/requests/coverage.json` | 目标项目的 coverage.py JSON |
 | `data/requests/pytest_output.txt` | 目标项目测试原始输出 |
 
-论文中使用的学号为 **20242081231**，项目组为 **于继昊（单人，组长）**。如你实际需要改为 202420811231，修改 `scripts/build_thesis.py` 封面处的学号后重新生成即可。
+论文中使用的学号为 **20242081231**，项目组为 **于继昊（单人，组长）**。当前定稿已按你删页后的内容更新：封面不编页码，正文页脚显示“第 X 页 / 共 33 页”，PDF 总页数为 34 页（含封面）。如只需改页脚或目录，请在 Word 中更新域/目录，不要重跑 `scripts/build_thesis.py`，否则会重新生成完整版并覆盖删页结果。
 
 ## 2. 把源程序提交到 GitHub
 
@@ -64,7 +64,7 @@ git log --oneline -10
 
 ## 5. 如果还需要改
 
-- 改封面/组员/学号：编辑 `scripts/build_thesis.py`，然后运行：
+- 当前定稿是手工删页后的 34 页版本；直接在 Word 中修改封面/组员/学号并更新目录即可。若确实要按原始完整版重新生成，可编辑 `scripts/build_thesis.py` 后运行：
 
 ```powershell
 & "C:\Users\Y\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe" scripts\build_thesis.py
