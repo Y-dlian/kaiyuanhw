@@ -20,7 +20,7 @@
 
 - 仓库地址：<https://github.com/Y-dlian/kaiyuanhw>
 - 分支：`main`
-- 本地 12 条按功能拆分的提交已推送；最近一次提交为 `docs: update TOC and footer after page deletions`。
+- 本地按功能拆分的提交已全部推送，远端与本地一致。
 
 如果后续还要更新：
 
